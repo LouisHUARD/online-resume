@@ -16,6 +16,7 @@ export default defineConfig({
         experience: resolve(__dirname, 'experience.html'),
         realisations: resolve(__dirname, 'realisations.html'),
         contact: resolve(__dirname, 'contact.html'),
+        cv: resolve(__dirname,'cv.html')
       }
     }
   },
